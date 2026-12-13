@@ -1,0 +1,21 @@
+{
+  "name": "anchor-desktop",
+  "version": "0.1.0",
+  "description": "Anchor — Multi-Device Agent Desktop Client (JS/Electron)",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^28.3.3"
+  },
+  "allowScripts": {
+    "electron@28.3.3": true
+  },
+  "dependencies": {
+    "@xterm/addon-fit": "^0.11.0",
+    "@xterm/xterm": "^6.0.0"
+  }
+}
