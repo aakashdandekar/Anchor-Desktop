@@ -1,4 +1,4 @@
-# Anchor Desktop Client
+# Anchor Desktop
 
 **Multi-Device Agent Desktop Client** — a Vantablack Electron desktop app that runs AI agent and terminal sessions (`xterm.js` PTY tabs) on your Linux machine, with install/uninstall scripts and a roadmap toward a container-isolated Tauri v2 Rust runtime.
 
@@ -12,7 +12,7 @@
 - [About Anchor](#about-anchor)
 - [Key Features](#key-features)
 - [How It Works](#how-it-works)
-- [⚠️ Security & Trust Boundary](#security--trust-boundary)
+- [ecurity & Trust Boundary](#security--trust-boundary)
 - [Requirements](#requirements)
 - [Quick Start — Installation](#quick-start--installation)
 - [Usage](#usage)
